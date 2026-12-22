@@ -1,0 +1,8 @@
+{
+  "name": "TuneFree - Global Music Discovery & Player",
+  "description": "Discover and listen to real music across languages and countries with authorized playback, personalized playlists, and favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
